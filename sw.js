@@ -5,8 +5,8 @@
  * deploy is a new worker with its own cache. A new worker waits until the page tells it to
  * take over, which the page does when the person presses Reload.
  */
-const VERSION = 'd0bb353217e9'
-const FILES = ["./assets/__vite-browser-external-BIHI7g3E.js","./assets/agentFrame-CIgRGN_s.js","./assets/de-o8BcGtBS.js","./assets/editor-DMVxuS3L.js","./assets/es-BhrTcLCA.js","./assets/favicon-CmaffBQr.svg","./assets/fr-Ch4_VZLw.js","./assets/gallery-DJenDvjh.css","./assets/gallery-DNp5o1Sk.js","./assets/it-toqs3k-S.js","./assets/main-BZhHS5cn.css","./assets/main-SKrfA0oc.js","./assets/menu-Cc2Wojpl.js","./assets/menu-DwLnkIqB.css","./assets/modulepreload-polyfill-B5Qt9EMX.js","./assets/ru-BtdGHHcc.js","./assets/tasmota-esptool.bundle-Clwi00s-.js","./assets/terminal-DOrYoP_4.css","./assets/terminal-DWFexEE4.js","./assets/tree-sitter-python-BlcJAWGl.wasm","./assets/tree-sitter-python-DFDl6xZ9.js","./assets/tree-sitter-qKYAACSa.wasm","./assets/vendor-D3-4yBDC.js","./favicon.svg","./index.html","./manifest.json","./media/SS.svg","./media/icon-192.png","./media/icon-512.png","./media/tabler-sprite.svg","./science.png"]
+const VERSION = '23099c647f19'
+const FILES = ["./assets/__vite-browser-external-BIHI7g3E.js","./assets/agentFrame-CIgRGN_s.js","./assets/de-smDfsMZI.js","./assets/editor-DMVxuS3L.js","./assets/es-DsXSwlMW.js","./assets/favicon-CmaffBQr.svg","./assets/fr-qeRfUfqs.js","./assets/gallery-DJenDvjh.css","./assets/gallery-DNp5o1Sk.js","./assets/it-Cf7CBHgq.js","./assets/main-BZhHS5cn.css","./assets/main-X6vG-a3G.js","./assets/menu-Cc2Wojpl.js","./assets/menu-DwLnkIqB.css","./assets/modulepreload-polyfill-B5Qt9EMX.js","./assets/ru-B2ejOidH.js","./assets/tasmota-esptool.bundle-Clwi00s-.js","./assets/terminal-DOrYoP_4.css","./assets/terminal-DWFexEE4.js","./assets/tree-sitter-python-BlcJAWGl.wasm","./assets/tree-sitter-python-DFDl6xZ9.js","./assets/tree-sitter-qKYAACSa.wasm","./assets/vendor-D3-4yBDC.js","./favicon.svg","./index.html","./manifest.json","./media/SS.svg","./media/icon-192.png","./media/icon-512.png","./media/tabler-sprite.svg","./science.png"]
 const CACHE = `studio-${VERSION}`
 
 self.addEventListener('install', (event) => {
