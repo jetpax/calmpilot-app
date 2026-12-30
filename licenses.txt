@@ -30,6 +30,7 @@ word on what each is used for. An app is under the LICENSE in its own folder.
   GCC's runtime libraries (GPL-3.0 with the GCC Runtime Library Exception)
   FreeInk SDK (MIT)
   EPDiy (LGPL-3.0)
+  GSLX680 firmware (Its maker's; no license came with it)
   HarfBuzz (MIT (old style))
   FreeType (FreeType License)
   Expat (MIT)
@@ -40,10 +41,11 @@ word on what each is used for. An app is under the LICENSE in its own folder.
   Hyphenation patterns (Free, with its notice)
   Lexend Deca (SIL Open Font License)
   Caveat (SIL Open Font License)
+  DSEG7 Classic (SIL Open Font License)
   IBM Plex Sans (SIL Open Font License)
   Dosis (SIL Open Font License)
   Google Sans (SIL Open Font License)
-  Noto Serif, Noto Serif Hebrew, Noto Naskh Arabic, Noto Serif Telugu (SIL Open Font License)
+  Noto Serif, Noto Serif Hebrew, Noto Naskh Arabic, Noto Serif Telugu, Noto Serif Bengali (SIL Open Font License)
   Noto Sans CJK (SIL Open Font License)
   Tabler Icons (MIT)
   Material Symbols (Apache-2.0)
@@ -51,6 +53,10 @@ word on what each is used for. An app is under the LICENSE in its own folder.
   CrossPoint Reader (MIT)
   PaperGraphCalc (MIT)
   Book Pet (MIT)
+  bluetti-power-manager (MIT)
+  Yale Bright Star Catalogue (Public domain)
+  d3-celestial (BSD-3-Clause)
+  12dicts (Public domain, and AGID's own notice)
   Sokoban levels (With the authors' permission)
   OpenClaw (MIT)
   uping (MIT)
@@ -3009,6 +3015,17 @@ Public License instead of this License.  But first, please read
 <http://www.gnu.org/philosophy/why-not-lgpl.html>.
 
 ==============================================================================
+GSLX680 firmware
+==============================================================================
+
+The EEGO A4's touch chip's own program. Its maker's; no license came with it.
+https://github.com/Free-Ink/freeink-sdk
+
+This program runs on the EEGO A4's touch chip, a Silead GSLX680, which keeps none of its own and is sent it
+each time it starts. It is the maker's work. FreeInk took it from the firmware the EEGO A4 is sold with, as it
+is, and it came with no license. Neither CalmPilot's license nor FreeInk's covers it.
+
+==============================================================================
 HarfBuzz
 ==============================================================================
 
@@ -3587,6 +3604,107 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ==============================================================================
+DSEG7 Classic
+==============================================================================
+
+The digits of Battery, CaffiMax and Power Station. SIL Open Font License.
+https://github.com/keshikan/DSEG
+
+Copyright (c) 2017, keshikan (http://www.keshikan.net),
+with Reserved Font Name "DSEG".
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+==============================================================================
 IBM Plex Sans
 ==============================================================================
 
@@ -3885,7 +4003,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ==============================================================================
-Noto Serif, Noto Serif Hebrew, Noto Naskh Arabic, Noto Serif Telugu
+Noto Serif, Noto Serif Hebrew, Noto Naskh Arabic, Noto Serif Telugu, Noto Serif Bengali
 ==============================================================================
 
 Type. SIL Open Font License.
@@ -4245,6 +4363,211 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+==============================================================================
+bluetti-power-manager
+==============================================================================
+
+Phil Howard's way of talking to a BLUETTI power station, which Power Station is a port of. MIT.
+https://github.com/Gadgetoid/bluetti-power-manager
+
+MIT License
+
+Copyright (c) 2026 Phil Howard
+Copyright (c) 2026 Jonathan Elliot Peace
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+Yale Bright Star Catalogue
+==============================================================================
+
+Ink Sky's stars. Public domain.
+https://heasarc.gsfc.nasa.gov/w3browse/star-catalog/bsc5p.html
+
+The Yale Bright Star Catalogue, 5th edition, as NASA's HEASARC gives it. Public domain.
+
+==============================================================================
+d3-celestial
+==============================================================================
+
+Ink Sky's constellations. BSD-3-Clause.
+https://github.com/ofrohn/d3-celestial
+
+Copyright (c) 2015, Olaf Frohn
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+==============================================================================
+12dicts
+==============================================================================
+
+Word Hive's words. Public domain, and AGID's own notice.
+http://wordlist.aspell.net/12dicts/
+
+Word Hive's puzzles (data/puzzles.txt) are built from 2of12inf.txt of 12dicts 6.0.2,
+compiled by Alan Beale (http://wordlist.aspell.net/12dicts/). Alan Beale released the 12dicts
+lists to the public domain and asks for acknowledgment of their use. The inflected forms of
+2of12inf come from AGID, under the notice below (from 12dicts' agid.txt).
+
+COPYRIGHT AND SOURCE:
+
+The final product is under the following copyright, as well as any
+copyrights mentioned below.
+
+  Copyright 2000 by Kevin Atkinson
+
+  Permission to use, copy, modify, distribute and sell this database,
+  the associated scripts, the output created form the scripts and its
+  documentation for any purpose is hereby granted without fee,
+  provided that the above copyright notice appears in all copies and
+  that both that copyright notice and this permission notice appear in
+  supporting documentation. Kevin Atkinson makes no representations
+  about the suitability of this array for any purpose. It is provided
+  "as is" without express or implied warranty.
+
+The part-of-speech database used is created form the Moby
+part-of-speech database which is in the public domain:
+
+    The Moby lexicon project is complete and has
+    been place into the public domain. Use, sell,
+    rework, excerpt and use in any way on any platform.
+
+    Placing this material on internal or public servers is
+    also encouraged. The compiler is not aware of any
+    export restrictions so freely distribute world-wide.
+
+    You can verify the public domain status by contacting
+
+    Grady Ward
+    3449 Martha Ct.
+    Arcata, CA  95521-4884
+
+    grady@netcom.com
+    grady@northcoast.com
+
+and the WordNet database which is under the following copyright:
+
+    This software and database is being provided to you, the LICENSEE, by
+    Princeton University under the following license.  By obtaining, using
+    and/or copying this software and database, you agree that you have
+    read, understood, and will comply with these terms and conditions.:
+
+    Permission to use, copy, modify and distribute this software and
+    database and its documentation for any purpose and without fee or
+    royalty is hereby granted, provided that you agree to comply with
+    the following copyright notice and statements, including the disclaimer,
+    and that the same appear on ALL copies of the software, database and
+    documentation, including modifications that you make for internal
+    use or for distribution.
+
+    WordNet 1.6 Copyright 1997 by Princeton University.  All rights reserved.
+
+    THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND PRINCETON
+    UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR
+    IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON
+    UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT-
+    ABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE
+    OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT
+    INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR
+    OTHER RIGHTS.
+
+    The name of Princeton University or Princeton may not be used in
+    advertising or publicity pertaining to distribution of the software
+    and/or database.  Title to copyright in this software, database and
+    any associated documentation shall at all times remain with
+    Princeton University and LICENSEE agrees to preserve same.
+
+The word list used is a combination of several word list:
+
+1) Most of the word lists from the Moby Words package:
+
+     10196pla.ces 113809of.fic 21986na.mes 256772co.mpo 354984si.ngl
+     3897male.nam 4160offi.cia 4946fema.len 6213acro.nym 74550com.mon
+
+   The Moby Word package, like the Part-Of-Speech database is in the
+   public domain.
+
+2) The ENABLE2K word lists which is in the public domain:
+
+     The ENABLE master word list, WORD.LST, is herewith formally
+     released into the Public Domain. Anyone is free to use it or
+     distribute it in any manner they see fit. No fee or registration
+     is required for its use nor are "contributions" solicited (if you
+     feel you absolutely must contribute something for your own peace
+     of mind, the authors of the ENABLE list ask that you make a
+     donation on their behalf to your favorite charity). This word
+     list is our gift to the Scrabble community, as an alternate to
+     "official" word lists. Game designers may feel free to
+     incorporate the WORD.LST into their games. Please mention the
+     source and credit us as originators of the list. Note that if
+     you, as a game designer, use the WORD.LST in your product, you
+     may still copyright and protect your product, but you may *not*
+     legally copyright or in any way restrict redistribution of the
+     WORD.LST portion of your product. This *may* under law restrict
+     your rights to restrict your users' rights, but that is only
+     fair.
+
+3) All of the word lists in the ENABLE2K Supplemnt which consists of:
+
+     2DICTS.LST  ALSO.LST   LETTERS.LST  OSPDADD.LST  UCACR.LST
+     ABLE.LST    LCACR.LST  NOPOS.LST    PLURALS.LST  UPPER.LST
+
+   All of these word lists are also in the public domain.
+
+4) The list of signature words from the YAWL package which is in the
+   public domain.
+
+5) The UK Advanced Cryptics Dictionary which in under the following
+   copyright:
+
+     Copyright (c) J Ross Beresford 1993-1999. All Rights Reserved.
+
+     The following restriction is placed on the use of this
+     publication: if The UK Advanced Cryptics Dictionary is used
+     in a software package or redistributed in any form, the
+     copyright notice must be prominently displayed and the text
+     of this document must be included verbatim.
+
+     There are no other restrictions: I would like to see the
+     list distributed as widely as possible.
+
+6) Some extra words found in the Part-Of-Speech database that was not
+   found in any of the above word list.
+
+7) Words found in the Jargon File Word List package, available at
+   http://aspell.sourceforge.net/wl/, which is in the Public Domain.
+
+8) And finally some extra words that I added myself.  These words can be
+   found in the file "extra-words"
+
+The "dontuse", "irregular", and "variant" file was created by me
+(Kevin Atkinson) from numerous sources.
 
 ==============================================================================
 Sokoban levels
