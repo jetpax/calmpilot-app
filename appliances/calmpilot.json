@@ -58,15 +58,16 @@
       "prepare": "Wake it first. If no port shows for it, turn it off and hold its top right key as you turn it on.",
       "maker": "Metalio" }
   ],
-  "scriptos": [{ "id": "calmpilot" }, { "id": "pfc", "once": true }],
+  "scriptos": [{ "id": "calmpilot" }, { "id": "pfc", "once": true, "installing": "Installing PFC, the on-device Agent…" }],
   "app": { "id": "calmpilot", "opens": "home", "gets": "getapps" },
   "setup": ["flash", "wifi", "install"],
   "pairing": "device",
   "install_slides": [
     {"img": "appliances/calmpilot-slides/home.png", "kind": "reader", "caption": "Home shows the time, your reading today and the book you're in."},
+    {"img": "appliances/calmpilot-slides/panel.png", "kind": "reader", "caption": "Swipe down from the top for the light, Settings and sleep."},
+    {"img": "appliances/calmpilot-slides/type.png", "kind": "reader", "caption": "Tap the middle of a page to change its font, size and spacing."},
     {"img": "appliances/calmpilot-slides/word.png", "kind": "reader", "caption": "Touch and hold a word to look it up."},
     {"img": "appliances/calmpilot-slides/passage.png", "kind": "reader", "caption": "Select a passage to save it, look it up or have it explained."},
-    {"img": "appliances/calmpilot-slides/agent.png", "kind": "reader", "caption": "The reader's agent explains what you picked out."},
     {"img": "appliances/calmpilot-slides/studio-home.jpg", "kind": "studio", "caption": "In Studio, put tiles on the reader's Home: tap one, or drag it on."},
     {"img": "appliances/calmpilot-slides/home-hive.png", "kind": "reader", "caption": "Send it, and the reader's Home changes to match."},
     {"img": "appliances/calmpilot-slides/library.jpg", "kind": "studio", "caption": "Choose from thousands of free books from Project Gutenberg and Standard Ebooks, and send them to the reader."},
@@ -77,6 +78,7 @@
     {"img": "appliances/calmpilot-slides/asleep.png", "kind": "reader", "caption": "Asleep, it shows a picture you choose, or your own words."}
   ],
   "install_slides_after": [
+    {"img": "appliances/calmpilot-slides/agent.png", "kind": "reader", "caption": "The reader's agent explains what you picked out."},
     {"img": "appliances/calmpilot-slides/weather.png", "kind": "reader", "caption": "Weather: now, the next hours and the days ahead."},
     {"img": "appliances/calmpilot-slides/sky.png", "kind": "reader", "caption": "Ink Sky: the night sky over you, worked out on the reader."},
     {"img": "appliances/calmpilot-slides/bookpet.png", "kind": "reader", "caption": "Book Pet: a pet that grows as you read."},
