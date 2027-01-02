@@ -60,7 +60,8 @@
     { "board": "eego_a4", "name": "EEGO A4", "chip": "ESP32-S3", "variant": "ESP32_S3_16_INK_A4",
       "description": "3.98-inch screen, touch, keys on the side",
       "prepare": "Wake it first.",
-      "maker": "EEGO" }
+      "maker": "EEGO",
+      "makers_page": "https://flash.eegoread.com/" }
   ],
   "scriptos": [{ "id": "calmpilot" }, { "id": "pfc", "once": true, "installing": "Installing PFC, the on-device Agent…" }],
   "app": { "id": "calmpilot", "opens": "home", "gets": "getapps" },
